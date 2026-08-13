@@ -67,6 +67,11 @@ const sidebars = {
         },
         {
           type: 'doc',
+          id: 'MATEMATICA/plan-recapitulare-x',
+          label: 'Plan Recapitulare Clasa X',
+        },
+        {
+          type: 'doc',
           id: 'MATEMATICA/test-ecuatii',
           label: 'Test Ecuații KaTeX',
         },
