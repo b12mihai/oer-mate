@@ -1,0 +1,51 @@
+stages:
+  - docusaurus
+
+build_dir: /build
+output_dir: /output
+output_type: last
+
+docusaurus:
+  plugin: docusaurus
+  options:
+    course_name: Mate10
+    sidebar: js
+    structure:
+      - Acasă: chapters/landing-page/README.md
+      - MATEMATICA:
+          path: chapters/MATEMATICA/
+          extra:
+            - media/
+          subsections:
+            - Manuale: manuale.md
+            - "Gimnaziu: Lecții": materiale-58.md
+            - "Liceu: Lecții": materiale-912.md
+            - "Teleșcoala TVR": ytvideos/telescoala.md
+            - "Teleșcoala TVR - Liceu": ytvideos/telescoala-liceu.md
+            - "Khan Academy": ytvideos/khan.md
+            - "Rezolvare teste antrenament": ytvideos/rezvexamen.md
+            - "Programe școlare": programe.md
+            - Bacalaureat: bacalaureat.md
+            - "Admitere Politehnica": subiecte.md
+            - Donează: doneaza.md
+      - INFORMATICA:
+          path: chapters/INFORMATICA/
+          subsections:
+            - "Manuale Informatica": manuale.md
+            - "C++ Basics": cap1C.md
+            - "Design patterns": patterns.md
+            - "Visual Studio Code": vscode.md
+            - Vectori: vectori.md
+            - Pointeri: pointeri.md
+            - Functii: functii.md
+            - "Functii recursive": functii_recursive.md
+            - "Liste, stive, cozi": liste-stive-cozi.md
+            - "Lucru cu fișiere": fisiereC.md
+            - "Modele rezolvare subiecte": model-rezolvari-subiecte.md
+    config_meta:
+      title: Mate10.ro - Resurse educaționale
+      url: https://mate10.ro/
+      baseUrl: /
+      onBrokenLinks: warn
+      onBrokenMarkdownLinks: warn
+    copyright_string: Mihai Bărbulescu
