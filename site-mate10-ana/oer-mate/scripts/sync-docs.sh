@@ -11,7 +11,7 @@ mkdir -p "$DOCS/MATEMATICA" "$DOCS/INFORMATICA"
 cp "$ROOT/chapters/landing-page/README.md" "$DOCS/README.md"
 
 # MATEMATICA pages (ytvideos files land in MATEMATICA/ per sidebars.js)
-for f in manuale materiale-58 materiale-912 programe bacalaureat subiecte doneaza test-ecuatii; do
+for f in manuale materiale-58 materiale-912 programe bacalaureat subiecte test-ecuatii; do
   cp "$ROOT/chapters/MATEMATICA/${f}.md" "$DOCS/MATEMATICA/${f}.md"
 done
 for f in telescoala telescoala-liceu khan rezvexamen; do

@@ -67,11 +67,6 @@ const sidebars = {
         },
         {
           type: 'doc',
-          id: 'MATEMATICA/doneaza',
-          label: 'Donează',
-        },
-        {
-          type: 'doc',
           id: 'MATEMATICA/test-ecuatii',
           label: 'Test Ecuații KaTeX',
         },
