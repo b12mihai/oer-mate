@@ -45,7 +45,7 @@ sync:
 
 build-local: sync
 	@echo "Building site locally (recommended) ..."
-	cd website && npm install && npm run build
+	cd website && npm install --no-audit --no-fund && npm run build
 	@echo ""
 	@echo "Build output: website/build/"
 	@echo "Preview with: make serve-local"

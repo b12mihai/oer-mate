@@ -17,6 +17,14 @@ done
 for f in telescoala telescoala-liceu khan rezvexamen; do
   cp "$ROOT/chapters/MATEMATICA/ytvideos/${f}.md" "$DOCS/MATEMATICA/${f}.md"
 done
+for f in "$ROOT"/chapters/MATEMATICA/ytvideos/saptamana-*.md; do
+  cp "$f" "$DOCS/MATEMATICA/$(basename "$f")"
+done
+
+# Bacalaureat 2030 program pages (subfolder)
+if [ -d "$ROOT/chapters/MATEMATICA/programe-bac-2030" ]; then
+  cp -r "$ROOT/chapters/MATEMATICA/programe-bac-2030" "$DOCS/MATEMATICA/programe-bac-2030"
+fi
 
 # Copy media assets to static/media/
 rm -rf "$ROOT/website/static/media"
