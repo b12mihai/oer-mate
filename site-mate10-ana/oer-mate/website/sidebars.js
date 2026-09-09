@@ -27,18 +27,13 @@ const sidebars = {
         },
         {
           type: 'doc',
-          id: 'MATEMATICA/materiale-912',
-          label: 'Liceu: Lecții',
-        },
-        {
-          type: 'doc',
           id: 'MATEMATICA/telescoala',
           label: 'Teleșcoala TVR',
         },
         {
           type: 'doc',
           id: 'MATEMATICA/telescoala-liceu',
-          label: 'Teleșcoala TVR - Liceu',
+          label: 'Liceu - Lecții matematică',
         },
         {
           type: 'doc',
@@ -70,6 +65,13 @@ const sidebars = {
             { type: 'doc', id: 'MATEMATICA/saptamana-10', label: 'Săptămâna 10' },
             { type: 'doc', id: 'MATEMATICA/saptamana-11', label: 'Săptămâna 11' },
             { type: 'doc', id: 'MATEMATICA/saptamana-12', label: 'Săptămâna 12' },
+            { type: 'doc', id: 'MATEMATICA/saptamana-13', label: 'Săptămâna 13' },
+            { type: 'doc', id: 'MATEMATICA/saptamana-14', label: 'Săptămâna 14' },
+            { type: 'doc', id: 'MATEMATICA/saptamana-15', label: 'Săptămâna 15' },
+            { type: 'doc', id: 'MATEMATICA/saptamana-16', label: 'Săptămâna 16' },
+            { type: 'doc', id: 'MATEMATICA/saptamana-17', label: 'Săptămâna 17' },
+            { type: 'doc', id: 'MATEMATICA/saptamana-18', label: 'Săptămâna 18' },
+            { type: 'doc', id: 'MATEMATICA/saptamana-19', label: 'Săptămâna 19' },
           ],
         },
         {
@@ -108,7 +110,7 @@ const sidebars = {
         {
           type: 'doc',
           id: 'MATEMATICA/plan-recapitulare-x',
-          label: 'Plan Recapitulare Clasa X',
+          label: 'Plan Recapitulare',
         },
         {
           type: 'doc',
